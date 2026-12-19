@@ -4,7 +4,7 @@ I built this repo to practice the day-to-day work of IT help desk, customer supp
 
 The web app is a training desk for a general clinical environment. Every user, ticket, and log is synthetic. There is no real PHI in this project.
 
-**Live demo:** after GitHub Pages is enabled for this repository, the built app publishes from `main`.  
+**Live demo:** [https://jalen-vita.github.io/meddesk-it-helpdesk/](https://jalen-vita.github.io/meddesk-it-helpdesk/)  
 **Local demo:** follow the setup steps below.
 
 ## What this toolkit covers
