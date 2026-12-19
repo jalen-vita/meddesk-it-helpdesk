@@ -54,7 +54,7 @@ export const GUIDES: GuideArticle[] = [
       'Delete the message only after IT confirms it was captured.',
     ],
     tips: [
-      'EACH IT will not ask you to “verify your account” from a personal email.',
+      'MedDesk IT will not ask you to “verify your account” from a personal email.',
       'Hover over links on a desktop to preview the real address before any click — and still do not click unexpected ones.',
     ],
   },
@@ -68,7 +68,7 @@ export const GUIDES: GuideArticle[] = [
     steps: [
       'Confirm home or hotel internet works by opening a public website.',
       'Insert the CAC and open the approved VPN client. Do not install a different VPN from a search result.',
-      'Choose the EACH gateway and sign in with your domain account plus MFA.',
+      'Choose the clinic VPN gateway and sign in with your domain account plus MFA.',
       'If the client says the certificate is missing, reseat the CAC and restart the client once.',
       'If it still fails, reboot, try a phone hotspot, and call the help desk with the exact error text. Do not send screenshots that show patient data.',
     ],
@@ -89,7 +89,7 @@ export const GUIDES: GuideArticle[] = [
       'Print a configuration page from the panel if the menu allows it.',
       'If the panel is Ready, ask one coworker to print. If everyone fails, call the help desk.',
       'Do not leave wristbands or labels with patient names on the tray. Collect them or shred them.',
-      'Tell the help desk the printer name on the label (for example EACH-PRN-CL4-02) and the clinic.',
+      'Tell the help desk the printer name on the label (for example MED-PRN-CL4-02) and the clinic.',
     ],
     tips: [
       'Restarting the PC rarely fixes a printer that is jammed.',

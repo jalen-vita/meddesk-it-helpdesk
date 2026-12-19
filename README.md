@@ -1,8 +1,8 @@
 # MedDesk IT — Clinical Help Desk & Endpoint Support Toolkit
 
-I built this repo to show the day-to-day work of an entry-level **IT Specialist (Customer Support)** on a hospital floor: take the call, find the failed layer, restore access with least privilege, write a clean ticket, and keep patient information out of the notes.
+I built this repo to practice the day-to-day work of IT help desk, customer support, and systems support: take the call, find the failed layer, restore access with least privilege, write a clean ticket, and keep patient information out of the notes.
 
-The web app is a training desk for **Evans Army Community Hospital, Fort Carson**. Every user, ticket, and log is synthetic. There is no real PHI in this project.
+The web app is a training desk for a general clinical environment. Every user, ticket, and log is synthetic. There is no real PHI in this project.
 
 **Live demo:** after GitHub Pages is enabled for this repository, the built app publishes from `main`.  
 **Local demo:** follow the setup steps below.
@@ -17,23 +17,23 @@ The web app is a training desk for **Evans Army Community Hospital, Fort Carson*
 | Diagnostics | Walk a decision tree for APIPA, DNS, slow disk, printer offline, or lockout. Paste `ipconfig /all`, `ping`, `tracert`, or event logs and get root-cause steps. |
 | Staff guides | Hand a nurse or clerk a short guide for CAC/MFA, workstation locking, phishing, VPN reconnect, or an offline printer. |
 
-## Job skills matrix
+## Core IT support skills covered
 
-| Federal 2210 customer-support duty | Where it shows up in this repo |
+| Skill area | Where it shows up in this repo |
 | --- | --- |
-| Diagnose and resolve customer-reported IT incidents | Incident queue, root-cause fields, decision trees, log analyzer |
-| Document findings and talk clearly with non-technical staff | Customer templates, staff guides, HIPAA ticketing SOP |
-| Create and maintain domain user accounts | Simulated AD manager and `scripts/New-ClinicalDomainUser.ps1` |
+| Incident triage and resolution | Incident queue, root-cause fields, decision trees, log analyzer |
+| Customer communication | Customer templates, staff guides, HIPAA ticketing SOP |
+| Active Directory and account management | Simulated AD manager and `scripts/New-ClinicalDomainUser.ps1` |
 | Password resets, lockouts, onboarding, offboarding, RBAC | Role templates, audit log, lockout decision tree |
-| Support end-user devices, software installs, and training | Hardware/EUD tickets, software ticket, knowledge base |
-| Troubleshoot hardware, software, and communication lines | `ipconfig` / ping / tracert samples, `Invoke-EudDiagnostics.ps1`, `net_diag.sh` |
-| DNS, DHCP, gateway, NIC, VPN, printer paths | APIPA and DNS trees, printer guide, network scripts |
-| HIPAA, PHI/PII protection, least privilege, audit logs | Guardrail, SOP, Disabled OU offboarding, immutable audit rows |
-| CompTIA Security+ fundamentals | Identity proofing, MFA/CAC guidance, phishing reporting, least privilege |
-| Attention to Detail | SLA clocks, structured notes, redaction before save |
-| Customer Service | Plain-language updates and clinic-ready guides |
-| Oral / Written Communication | Ticket templates and SOP note standard |
-| Problem Solving | Layered troubleshooting from cable and DHCP up to the application |
+| Endpoint and software support | Hardware/EUD tickets, software ticket, knowledge base |
+| Hardware, software, and network troubleshooting | `ipconfig` / ping / tracert samples, `Invoke-EudDiagnostics.ps1`, `net_diag.sh` |
+| DNS, DHCP, gateway, NIC, VPN, and printer paths | APIPA and DNS trees, printer guide, network scripts |
+| Privacy and security compliance | Guardrail, SOP, Disabled OU offboarding, immutable audit rows |
+| Security fundamentals | Identity proofing, MFA/CAC guidance, phishing reporting, least privilege |
+| Attention to detail | SLA clocks, structured notes, redaction before save |
+| Customer service | Plain-language updates and clinic-ready guides |
+| Written communication | Ticket templates and SOP note standard |
+| Problem solving | Layered troubleshooting from cable and DHCP up to the application |
 
 ## Architecture
 
@@ -111,4 +111,4 @@ Do not load real hospital logs, ticket exports, or screenshots into this demo. I
 
 ## About me
 
-I am Jalen Boyd, a computer science, IT, and networking student. I built MedDesk IT to practice the habits a GS-9 customer-support technician needs on day one: calm triage, careful account work, layered troubleshooting, and notes a privacy officer would accept.
+I am Jalen Boyd, a computer science, IT, and networking student. I built MedDesk IT to practice help desk, account admin, and troubleshooting habits I want on day one: calm triage, careful account work, layered diagnosis, and notes a privacy officer would accept.

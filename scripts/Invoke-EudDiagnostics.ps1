@@ -20,7 +20,7 @@
     .\Invoke-EudDiagnostics.ps1
 
 .EXAMPLE
-    .\Invoke-EudDiagnostics.ps1 -ComputerName EACH-RAD-WS14 -OutputDirectory .\reports
+    .\Invoke-EudDiagnostics.ps1 -ComputerName MED-RAD-WS14 -OutputDirectory .\reports
 #>
 [CmdletBinding()]
 param(

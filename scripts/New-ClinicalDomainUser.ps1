@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Provision a least-privilege clinic domain user for Evans Army Community Hospital.
+    Provision a least-privilege clinic domain user for a healthcare help desk lab.
 
 .DESCRIPTION
     Creates (or dry-runs) an Active Directory user from a role template:
@@ -57,7 +57,7 @@ param(
 
     [string]$AuditLogPath = $(Join-Path -Path $PSScriptRoot -ChildPath 'audit-domain-users.csv'),
 
-    [string]$DomainDnsName = 'each.med'
+    [string]$DomainDnsName = 'med.local'
 )
 
 Set-StrictMode -Version Latest
@@ -65,19 +65,19 @@ $ErrorActionPreference = 'Stop'
 
 $RoleTemplates = @{
     'Nursing Staff' = @{
-        Ou     = 'OU=Nursing,OU=Clinical,DC=each,DC=med'
+        Ou     = 'OU=Nursing,OU=Clinical,DC=med,DC=local'
         Groups = @('GG-EHR-Nursing', 'GG-Clinic-Print', 'GG-VPN-Clinical', 'GG-MFA-Required')
     }
     'Clinic Admin'  = @{
-        Ou     = 'OU=Admin,OU=Clinical,DC=each,DC=med'
+        Ou     = 'OU=Admin,OU=Clinical,DC=med,DC=local'
         Groups = @('GG-EHR-FrontDesk', 'GG-Clinic-Print', 'GG-Scheduling', 'GG-MFA-Required')
     }
     'Radiology Tech' = @{
-        Ou     = 'OU=Radiology,OU=Clinical,DC=each,DC=med'
+        Ou     = 'OU=Radiology,OU=Clinical,DC=med,DC=local'
         Groups = @('GG-PACS-Tech', 'GG-EHR-Read', 'GG-Clinic-Print', 'GG-MFA-Required')
     }
     'IT Support'    = @{
-        Ou     = 'OU=HelpDesk,OU=IT,DC=each,DC=med'
+        Ou     = 'OU=HelpDesk,OU=IT,DC=med,DC=local'
         Groups = @('GG-HelpDesk-Tier1', 'GG-EUD-Remote', 'GG-VPN-IT', 'GG-MFA-Required')
     }
 }

@@ -12,12 +12,12 @@ export const SAMPLE_LOGS: SampleLog[] = [
     logType: 'ipconfig /all',
     content: `Windows IP Configuration
 
-   Host Name . . . . . . . . . . . . : EACH-RAD-WS14
-   Primary Dns Suffix  . . . . . . . : each.med
+   Host Name . . . . . . . . . . . . : MED-RAD-WS14
+   Primary Dns Suffix  . . . . . . . : med.local
    Node Type . . . . . . . . . . . . : Hybrid
    IP Routing Enabled. . . . . . . . : No
    WINS Proxy Enabled. . . . . . . . : No
-   DNS Suffix Search List. . . . . . : each.med
+   DNS Suffix Search List. . . . . . : med.local
 
 Ethernet adapter Ethernet:
 
@@ -40,8 +40,8 @@ Ethernet adapter Ethernet:
     logType: 'ipconfig /all',
     content: `Windows IP Configuration
 
-   Host Name . . . . . . . . . . . . : EACH-PC-CL4-07
-   Primary Dns Suffix  . . . . . . . : each.med
+   Host Name . . . . . . . . . . . . : MED-PC-CL4-07
+   Primary Dns Suffix  . . . . . . . : med.local
 
 Ethernet adapter Ethernet:
 
@@ -90,7 +90,7 @@ Approximate round trip times in milli-seconds:
     id: 'tracert-fail',
     label: 'tracert — path dies after clinic edge',
     logType: 'tracert',
-    content: `Tracing route to ehr.each.med [10.40.8.25]
+    content: `Tracing route to ehr.med.local [10.40.8.25]
 over a maximum of 30 hops:
 
   1     1 ms     1 ms     1 ms  10.40.14.1
@@ -116,12 +116,12 @@ Description:
 A user account was locked out.
 
 Subject:
-	Security ID:		EACH\\DC01$
+	Security ID:		MED\\DC01$
 	Account Name:		DC01$
 Account That Was Locked Out:
 	Account Name:		jchen
-	Account Domain:		EACH
-Caller Computer Name:	EACH-PC-CL2-03
+	Account Domain:		MED
+Caller Computer Name:	MED-PC-CL2-03
 
 Log Name: Security
 Event ID: 4625

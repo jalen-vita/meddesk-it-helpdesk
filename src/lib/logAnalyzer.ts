@@ -115,11 +115,11 @@ function analyzeIpconfig(text: string): DiagnosticFinding[] {
           rootCause:
             'Name resolution will fail even if ping-by-IP works. Clinic apps that use hostnames will look "down".',
           steps: [
-            'Confirm DHCP option 6 or the static DNS list points at EACH resolvers.',
+            'Confirm DHCP option 6 or the static DNS list points at clinic DNS resolvers.',
             'Flush the client cache after correcting DNS.',
             'Test nslookup for the EHR hostname.',
           ],
-          commands: ['ipconfig /flushdns', 'nslookup ehr.each.med', 'ipconfig /all'],
+          commands: ['ipconfig /flushdns', 'nslookup ehr.med.local', 'ipconfig /all'],
         },
         findings.length,
       ),
@@ -155,7 +155,7 @@ function analyzeIpconfig(text: string): DiagnosticFinding[] {
           evidence: `IPv4 ${ipv4}; gateway ${gateway ?? 'n/a'}; DHCP ${dhcp ?? 'n/a'}`,
           rootCause: 'No APIPA, disconnect, or missing gateway was found in this ipconfig output.',
           steps: ['Continue with ping and DNS tests if the user still cannot reach clinic systems.'],
-          commands: ['ping <gateway>', 'nslookup ehr.each.med'],
+          commands: ['ping <gateway>', 'nslookup ehr.med.local'],
         },
         findings.length,
       ),
@@ -339,7 +339,7 @@ function analyzeEventLog(text: string): DiagnosticFinding[] {
           ],
           commands: [
             'Get-WinEvent -FilterHashtable @{LogName="Security"; Id=4625} -MaxEvents 15',
-            'nltest /dsgetdc:each.med',
+            'nltest /dsgetdc:med.local',
           ],
         },
         findings.length,

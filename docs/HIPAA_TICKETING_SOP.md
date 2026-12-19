@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Help desk technicians restore clinic systems while protecting PHI and PII. A fast fix that leaks an MRN, SSN, or date of birth is still a failed ticket.
+On this desk I restore clinic systems while protecting PHI and PII. A fast fix that leaks an MRN, SSN, or date of birth is still a failed ticket.
 
 ## What counts as PHI / PII on this desk
 
@@ -38,7 +38,7 @@ Use this shape:
 - **Customer update:** Plain-language next step
 - **Root cause:** The failed layer (cable, DHCP, DNS, account lockout, disk, driver)
 
-Good: `EACH-RAD-WS14 assigned 169.254.88.21. Renew failed. Escalated DHCP on radiology VLAN.`
+Good: `MED-RAD-WS14 assigned 169.254.88.21. Renew failed. Escalated DHCP on radiology VLAN.`
 
 Bad: `Patient [name], MRN 123456, cannot be scanned because the PC is down.`
 

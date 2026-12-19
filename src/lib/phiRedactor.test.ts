@@ -22,7 +22,7 @@ describe('PHI/PII guardrail', () => {
 
   it('leaves operational ticket text intact', () => {
     const note =
-      'Workstation EACH-RAD-WS14 has APIPA 169.254.88.21. Ticket MD-1042. Gateway ping failed at 14:12.'
+      'Workstation MED-RAD-WS14 has APIPA 169.254.88.21. Ticket MD-1042. Gateway ping failed at 14:12.'
     const result = redactPhi(note)
     expect(result.hadPhi).toBe(false)
     expect(result.redacted).toBe(note)

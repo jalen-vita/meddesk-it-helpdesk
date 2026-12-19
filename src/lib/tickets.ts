@@ -131,7 +131,7 @@ export function customerTemplate(ticket: Ticket): string {
   const first = ticket.requester.split(' ')[0] ?? ticket.requester
   switch (ticket.category) {
     case 'Hardware/EUD':
-      return `Hi ${first}, this is the EACH IT help desk. I have ticket ${ticket.id} for the workstation issue in ${ticket.clinic}. I will check the device, keep you posted, and confirm when you can log back in. Please save any open work if the computer is still responding.`
+      return `Hi ${first}, this is the MedDesk IT help desk. I have ticket ${ticket.id} for the workstation issue in ${ticket.clinic}. I will check the device, keep you posted, and confirm when you can log back in. Please save any open work if the computer is still responding.`
     case 'Network/Comm Lines':
       return `Hi ${first}, I am working ticket ${ticket.id} for the network connection on ${ticket.workstation} in ${ticket.clinic}. I will test the cable, address, and clinic switch path, then call you with a plain-language update. You do not need to change any network settings yourself.`
     case 'Domain Accounts':

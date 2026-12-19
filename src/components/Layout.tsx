@@ -20,7 +20,7 @@ export function Layout() {
             MD
           </span>
           <div>
-            <p className="brand-kicker">Evans Army Community Hospital · Fort Carson</p>
+            <p className="brand-kicker">Clinical IT help desk · training desk</p>
             <h1>MedDesk IT</h1>
             <p className="brand-sub">Clinical Help Desk & Endpoint Support Toolkit</p>
           </div>
@@ -44,8 +44,8 @@ export function Layout() {
       </main>
       <footer className="footer">
         <p>
-          Built by Jalen Boyd for entry-level IT Specialist (Customer Support) practice.
-          Simulated Active Directory and ticket data stay in this browser.
+          I built this training desk to practice clinical help desk, account admin, and
+          troubleshooting work. Simulated Active Directory and ticket data stay in this browser.
         </p>
       </footer>
     </div>

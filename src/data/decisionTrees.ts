@@ -121,13 +121,13 @@ export const DECISION_TREES: DecisionTree[] = [
       },
       nslookup: {
         id: 'nslookup',
-        prompt: 'Does nslookup ehr.each.med return the expected clinic address?',
+        prompt: 'Does nslookup ehr.med.local return the expected clinic address?',
         yes: 'app',
         no: 'servers',
       },
       servers: {
         id: 'servers',
-        prompt: 'Are the adapter DNS servers the EACH resolvers (not blank, not 8.8.8.8 on a clinic VLAN)?',
+        prompt: 'Are the adapter DNS servers the clinic DNS resolvers (not blank, not 8.8.8.8 on a clinic VLAN)?',
         yes: 'resolver',
         no: 'fixDns',
       },

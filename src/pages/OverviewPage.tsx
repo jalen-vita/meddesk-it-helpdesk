@@ -32,11 +32,11 @@ export function OverviewPage() {
   return (
     <>
       <section className="card">
-        <p className="eyebrow">Portfolio demo for GS-9 IT Specialist (Customer Support)</p>
+        <p className="eyebrow">Clinical help desk practice</p>
         <h2>Help desk work that stays calm, documented, and safe for a hospital floor.</h2>
         <p className="muted">
-          This toolkit mirrors the daily work of a clinical customer-support technician:
-          triage incidents, restore domain access with least privilege, diagnose end-user
+          I built this desk to practice the daily work of IT customer support: triage
+          incidents, restore domain access with least privilege, diagnose end-user
           devices and network lines, and write updates that non-technical staff can follow.
           Every name, ticket, and log is synthetic.
         </p>
@@ -81,8 +81,8 @@ export function OverviewPage() {
           </ul>
         </article>
         <article className="card">
-          <p className="eyebrow">Federal competencies</p>
-          <h3>Mapped to how the work is done</h3>
+          <p className="eyebrow">Support skills</p>
+          <h3>How I try to work a ticket</h3>
           <div className="stack">
             {competencies.map((item) => (
               <div key={item.title}>

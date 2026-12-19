@@ -9,28 +9,28 @@ import type {
 export const ROLE_TEMPLATES: RoleTemplate[] = [
   {
     role: 'Nursing Staff',
-    ou: 'OU=Nursing,OU=Clinical,DC=each,DC=med',
+    ou: 'OU=Nursing,OU=Clinical,DC=med,DC=local',
     groups: ['GG-EHR-Nursing', 'GG-Clinic-Print', 'GG-VPN-Clinical', 'GG-MFA-Required'],
     description: 'Charting, clinic printers, and VPN. No admin rights.',
     mailbox: true,
   },
   {
     role: 'Clinic Admin',
-    ou: 'OU=Admin,OU=Clinical,DC=each,DC=med',
+    ou: 'OU=Admin,OU=Clinical,DC=med,DC=local',
     groups: ['GG-EHR-FrontDesk', 'GG-Clinic-Print', 'GG-Scheduling', 'GG-MFA-Required'],
     description: 'Scheduling and front-desk EHR. No radiology or admin tools.',
     mailbox: true,
   },
   {
     role: 'Radiology Tech',
-    ou: 'OU=Radiology,OU=Clinical,DC=each,DC=med',
+    ou: 'OU=Radiology,OU=Clinical,DC=med,DC=local',
     groups: ['GG-PACS-Tech', 'GG-EHR-Read', 'GG-Clinic-Print', 'GG-MFA-Required'],
     description: 'PACS modality workstations and read-only EHR.',
     mailbox: true,
   },
   {
     role: 'IT Support',
-    ou: 'OU=HelpDesk,OU=IT,DC=each,DC=med',
+    ou: 'OU=HelpDesk,OU=IT,DC=med,DC=local',
     groups: ['GG-HelpDesk-Tier1', 'GG-EUD-Remote', 'GG-VPN-IT', 'GG-MFA-Required'],
     description: 'Help desk tools and remote support. Separate from daily user account.',
     mailbox: true,
@@ -52,13 +52,13 @@ export function buildSamAccountName(firstName: string, lastName: string): string
 }
 
 export function buildUpn(samAccountName: string): string {
-  return `${samAccountName}@each.med`
+  return `${samAccountName}@med.local`
 }
 
 export function generateTempPassword(seed = Date.now()): string {
   const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%'
   let value = seed
-  let password = 'Each-'
+  let password = 'Med-'
   for (let i = 0; i < 10; i += 1) {
     value = (value * 1664525 + 1013904223) >>> 0
     password += alphabet[value % alphabet.length]
@@ -110,7 +110,7 @@ export function previewOffboardCommand(account: DomainAccount): string {
     `  Select-Object -ExpandProperty MemberOf |`,
     `  ForEach-Object { Remove-ADGroupMember -Identity $_ -Members ${psQuote(account.samAccountName)} -Confirm:$false }`,
     `Move-ADObject -Identity (Get-ADUser ${psQuote(account.samAccountName)}).DistinguishedName \``,
-    `  -TargetPath 'OU=Disabled,OU=IT,DC=each,DC=med'`,
+    `  -TargetPath 'OU=Disabled,OU=IT,DC=med,DC=local'`,
   ].join('\n')
 }
 
@@ -199,7 +199,7 @@ export function offboardAccount(account: DomainAccount): DomainAccount {
     ...account,
     status: 'Disabled',
     groups: [],
-    ou: 'OU=Disabled,OU=IT,DC=each,DC=med',
+    ou: 'OU=Disabled,OU=IT,DC=med,DC=local',
   }
 }
 
