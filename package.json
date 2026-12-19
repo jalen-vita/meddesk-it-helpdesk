@@ -2,7 +2,7 @@
   "name": "meddesk-it-helpdesk",
   "private": true,
   "version": "1.0.0",
-  "description": "MedDesk IT — Clinical Help Desk & Endpoint Support Toolkit",
+  "description": "MedDesk IT: Clinical Help Desk & Endpoint Support Toolkit",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -1,4 +1,4 @@
-# HIPAA Ticketing SOP — MedDesk IT
+# HIPAA Ticketing SOP: MedDesk IT
 
 **Owner:** Clinical Help Desk  
 **Applies to:** Incident notes, account actions, remote support, and customer updates  

@@ -134,7 +134,7 @@ Write-Host ("UPN      : {0}" -f $upn)
 Write-Host ("Role     : {0}" -f $Role)
 Write-Host ("OU       : {0}" -f $template.Ou)
 Write-Host ("Groups   : {0}" -f ($template.Groups -join ', '))
-Write-Host ("AD module: {0}" -f ($(if ($adAvailable) { 'available' } else { 'not found — simulation mode' })))
+Write-Host ("AD module: {0}" -f ($(if ($adAvailable) { 'available' } else { 'not found, simulation mode' })))
 
 if (-not $adAvailable) {
     Write-Warning 'ActiveDirectory module not found. No directory changes will be made.'

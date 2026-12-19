@@ -8,7 +8,7 @@ export interface SampleLog {
 export const SAMPLE_LOGS: SampleLog[] = [
   {
     id: 'ipconfig-apipa',
-    label: 'ipconfig /all — Radiology APIPA',
+    label: 'ipconfig /all: Radiology APIPA',
     logType: 'ipconfig /all',
     content: `Windows IP Configuration
 
@@ -36,7 +36,7 @@ Ethernet adapter Ethernet:
   },
   {
     id: 'ipconfig-healthy',
-    label: 'ipconfig /all — healthy clinic PC',
+    label: 'ipconfig /all: healthy clinic PC',
     logType: 'ipconfig /all',
     content: `Windows IP Configuration
 
@@ -58,7 +58,7 @@ Ethernet adapter Ethernet:
   },
   {
     id: 'ping-timeout',
-    label: 'ping — gateway timeout',
+    label: 'ping: gateway timeout',
     logType: 'ping',
     content: `Pinging 10.40.14.1 with 32 bytes of data:
 Request timed out.
@@ -72,7 +72,7 @@ Ping statistics for 10.40.14.1:
   },
   {
     id: 'ping-ok',
-    label: 'ping — EHR host reachable',
+    label: 'ping: EHR host reachable',
     logType: 'ping',
     content: `Pinging 10.40.8.25 with 32 bytes of data:
 Reply from 10.40.8.25: bytes=32 time=1ms TTL=126
@@ -88,7 +88,7 @@ Approximate round trip times in milli-seconds:
   },
   {
     id: 'tracert-fail',
-    label: 'tracert — path dies after clinic edge',
+    label: 'tracert: path dies after clinic edge',
     logType: 'tracert',
     content: `Tracing route to ehr.med.local [10.40.8.25]
 over a maximum of 30 hops:
@@ -105,7 +105,7 @@ Trace complete.
   },
   {
     id: 'event-lockout',
-    label: 'Security log — account lockout',
+    label: 'Security log: account lockout',
     logType: 'event log',
     content: `Log Name: Security
 Source: Microsoft-Windows-Security-Auditing
@@ -134,7 +134,7 @@ Failure Reason: Unknown user name or bad password.
   },
   {
     id: 'event-disk',
-    label: 'System log — disk and dirty shutdown',
+    label: 'System log: disk and dirty shutdown',
     logType: 'event log',
     content: `Log Name: System
 Source: Microsoft-Windows-Kernel-Power

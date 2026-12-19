@@ -165,7 +165,7 @@ catch {
 $report | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $jsonPath -Encoding UTF8
 
 $md = @()
-$md += "# EUD diagnostic report — $ComputerName"
+$md += "# EUD diagnostic report: $ComputerName"
 $md += ""
 $md += "- Collected: $($report.generatedAt)"
 $md += "- Technician: $($report.collector)"

@@ -73,7 +73,7 @@ function psQuote(value: string): string {
 export function previewProvisionCommand(account: DomainAccount): string {
   const groups = account.groups.map((group) => psQuote(group)).join(', ')
   return [
-    `# Dry-run preview — least-privilege clinic onboarding`,
+    `# Dry-run preview: least-privilege clinic onboarding`,
     `New-ADUser -Name ${psQuote(account.displayName)} \``,
     `  -GivenName ${psQuote(account.firstName)} -Surname ${psQuote(account.lastName)} \``,
     `  -SamAccountName ${psQuote(account.samAccountName)} -UserPrincipalName ${psQuote(account.upn)} \``,

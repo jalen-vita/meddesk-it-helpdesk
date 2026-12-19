@@ -456,9 +456,9 @@ export function analyzeDiagnosticLog(raw: string): AnalyzerResult {
   const warning = findings.filter((item) => item.severity === 'warning').length
   const summary =
     critical > 0
-      ? `${critical} critical finding${critical === 1 ? '' : 's'} — start with link, address, or hardware before application troubleshooting.`
+      ? `${critical} critical finding${critical === 1 ? '' : 's'}. Start with link, address, or hardware before application troubleshooting.`
       : warning > 0
-        ? `${warning} warning${warning === 1 ? '' : 's'} — the path is partly working; isolate the failing layer next.`
+        ? `${warning} warning${warning === 1 ? '' : 's'}. The path is partly working, so isolate the failing layer next.`
         : 'No critical faults detected in this sample. Continue with the next layer if the user is still blocked.'
 
   return { logType, summary, findings }

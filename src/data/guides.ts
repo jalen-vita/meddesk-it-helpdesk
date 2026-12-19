@@ -55,7 +55,7 @@ export const GUIDES: GuideArticle[] = [
     ],
     tips: [
       'MedDesk IT will not ask you to “verify your account” from a personal email.',
-      'Hover over links on a desktop to preview the real address before any click — and still do not click unexpected ones.',
+      'Hover over links on a desktop to preview the real address before any click, and still do not click unexpected ones.',
     ],
   },
   {

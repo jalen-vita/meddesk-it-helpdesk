@@ -1,4 +1,4 @@
-# MedDesk IT — Clinical Help Desk & Endpoint Support Toolkit
+# MedDesk IT: Clinical Help Desk & Endpoint Support Toolkit
 
 I built this repo to practice the day-to-day work of IT help desk, customer support, and systems support: take the call, find the failed layer, restore access with least privilege, write a clean ticket, and keep patient information out of the notes.
 
@@ -11,7 +11,7 @@ The web app is a training desk for a general clinical environment. Every user, t
 
 | Workbench | What you can do |
 | --- | --- |
-| Incident queue | Search and filter Hardware/EUD, Network/Comm Lines, Domain Accounts, and Software/Install tickets. Track P1–P4 SLAs and move work from Open to Investigating to Resolved. |
+| Incident queue | Search and filter Hardware/EUD, Network/Comm Lines, Domain Accounts, and Software/Install tickets. Track P1 to P4 SLAs and move work from Open to Investigating to Resolved. |
 | HIPAA guardrail | Scan ticket notes for SSNs, MRNs, DOBs, phone numbers, and emails, then redact them before save. |
 | Domain accounts | Provision Nursing, Clinic Admin, Radiology, or IT Support users from least-privilege templates. Reset, lock, unlock, or offboard, with a PowerShell preview and an append-only audit log. |
 | Diagnostics | Walk a decision tree for APIPA, DNS, slow disk, printer offline, or lockout. Paste `ipconfig /all`, `ping`, `tracert`, or event logs and get root-cause steps. |

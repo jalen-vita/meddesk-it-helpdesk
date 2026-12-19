@@ -23,7 +23,7 @@ describe('ticket workflow', () => {
     expect(radiology[0]?.id).toBe('MD-1042')
   })
 
-  it('enforces Open → Investigating → Resolved', () => {
+  it('enforces Open to Investigating to Resolved', () => {
     const open = SEED_TICKETS.find((ticket) => ticket.id === 'MD-1043')
     expect(open).toBeDefined()
     expect(canTransition('Open', 'Resolved')).toBe(false)

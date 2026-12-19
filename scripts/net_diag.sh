@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# MedDesk IT — cross-platform network line and DNS/gateway diagnostic.
+# MedDesk IT: cross-platform network line and DNS/gateway diagnostic.
 # Runs on Linux and macOS. Collects interface, gateway, DNS, and reachability
 # evidence a help desk tech can paste into a ticket. No patient data is read.
 
@@ -168,7 +168,7 @@ note "IPv4 address: ${IPV4:-none}"
 if [ -z "${IPV4}" ]; then
   warn "no IPv4 address on the primary interface"
 elif printf '%s' "$IPV4" | grep -q '^169\.254\.'; then
-  warn "APIPA address $IPV4 — DHCP likely failed"
+  warn "APIPA address $IPV4. DHCP likely failed"
 else
   note "PASS  interface has a routable or lab IPv4 address"
 fi

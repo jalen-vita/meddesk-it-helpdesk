@@ -163,7 +163,7 @@ export const DECISION_TREES: DecisionTree[] = [
         id: 'app',
         prompt: 'Name lookup works',
         outcome: {
-          title: 'DNS is healthy — check the application',
+          title: 'DNS is healthy. Check the application',
           cause: 'The hostname resolves. The remaining fault is likely app, cert, or account related.',
           actions: [
             'Confirm the user can sign in and the app service is running.',
