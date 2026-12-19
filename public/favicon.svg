@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MedDesk IT">
+  <rect width="64" height="64" rx="14" fill="#16324f"/>
+  <rect x="10" y="18" width="44" height="30" rx="4" fill="#f4f1ea"/>
+  <rect x="16" y="24" width="20" height="3" rx="1.5" fill="#0f6e6b"/>
+  <rect x="16" y="31" width="32" height="3" rx="1.5" fill="#8aa0b2"/>
+  <rect x="16" y="38" width="26" height="3" rx="1.5" fill="#8aa0b2"/>
+  <circle cx="46" cy="22" r="8" fill="#b5812a"/>
+  <path d="M46 18.5v7M42.5 22h7" stroke="#fffdf8" stroke-width="2" stroke-linecap="round"/>
+</svg>
